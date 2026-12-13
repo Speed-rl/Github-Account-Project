@@ -1,0 +1,33 @@
+---
+title: "GitHub Assignment"
+author: "Jack Packwood-Clarke"
+date: "2026-12-13"
+output: html_document
+---
+
+Things i learned from each week of this course: 
+
+## Week 1 
+Basic Rmd work, how to format rmd.
+Also how to submit rmd, i had some initial problems with submitting as html which was becasuse i wasnt submitting via chrome html, and instead was submitting the raw data by accident.
+
+## Week 2 
+I learnt the difference bwteen explanatory and exploratory data analysis via the discussion post, alongside reinforcing ideas of how to use ggplot more effectively on r to produce high quality graphs. That wasnt necessarily something i learnt from the course directly, but its nonetheless something very important i got used to reusing from a prior dsci class i took.
+
+## Week 3 
+This was the first real week of learning for me, specifically getting used to practicing linear regression models, and learning when they are useful and when they are not so useful. For example, linear regression models not being useful when you have systematic errors as they can greatly influence the entire model. 
+ 
+## Week 4 
+Learning about logistic regression, as well as more ways in which linear regression is not best effective, for example, with classification variables which are not continuous. These do not fit a linear regression model well due to their more binary nature. By contrast, logistic regression does a much better job in the analayis of these variables.
+
+## Week 5 
+This was a very interesting week for me, learning GLMs and how versatile they are in comparison to standard linear regression models due to their ability to map non-linear distributions such as poisson distributions better. Also learning about overfitting in this week of the course so that my models will be better tailored to actual test data rather than just training data.
+
+## Week 6 
+This was another very interesting week as i uncovered a lot of stuff concerning decision trees and how those models learn iteratively as you increase the number of trees into a forest. I also learnt how much easier it is ato explain decision trees to a friend of mine that had no idea in comparison to something like a GLM. Finally I also spoke to an ai agent researcher that i know who was talking a lot about how decision trees are how ai agents are training each other now through machine learning with individual Ai agents acting as a decision tree to the researcher at the top who efffectively can see all of the "trees" and their outputs.
+
+## Week 7
+I have only just learnt this this week as i did not do the homework or reading due to a family emergency, however, i have learnt how k means clustering works and the benefits of it being unsupervised as well as the benefits of the fact you dont need labelled data as it is simply looking for patterns in the data, not where the data originated from.
+
+## Week 8
+This final week has not been so much about learning new material, but moreso about putting it all together and practicing the knowledge taught throughout the semester. However, i was taught about ioslides in rmd, which was new to me, rmd in and of itself is valuable and makes raw r - data readable, but to minimise that further into easily digestible slides so that non-dsci people can understand it would be invaluable in a workplace for meetings, presentations and the like. 
